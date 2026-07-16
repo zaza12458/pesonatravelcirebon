@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pesona Tour & Travel Cirebon melayani open trip, private trip, family gathering, study tour, dan company gathering dengan armada nyaman serta tour leader profesional.">
+  <title>Pesona Tour & Travel Cirebon</title>
+  <link rel="canonical" href="https://pesonatravelcirebon.com/">
+  <meta property="og:url" content="https://pesonatravelcirebon.com/">
+  <meta property="og:title" content="Pesona Tour & Travel Cirebon">
+  <meta property="og:description" content="Open trip, private trip, family gathering, study tour, dan company gathering dari Cirebon.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://www.google.com">
+  <style>
+    :root {
+      --navy: #0A4FA8;
+      --sky: #29B6F6;
+      --gold: #FFC107;
+      --ink: #102033;
+      --muted: #607086;
+      --line: #dbe7f4;
+      --soft: #f4f9fd;
+      --white: #ffffff;
+      --shadow: 0 18px 50px rgba(10, 79, 168, .16);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 50;
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(219, 231, 244, .8);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 210px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .brand img {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: var(--white);
+    }
+
+    .brand span {
+      display: block;
+      font-size: 13px;
+      line-height: 1.2;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .menu {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: #25415f;
+    }
+
+    .menu a {
+      white-space: nowrap;
+    }
+
+    .nav-action,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 18px;
+      border-radius: var(--radius);
+      font-weight: 800;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .nav-action,
+    .btn-primary {
+      color: var(--white);
+      background: var(--navy);
+      box-shadow: 0 10px 24px rgba(10, 79, 168, .22);
+    }
+
+    .btn-secondary {
+      color: var(--navy);
+      background: var(--white);
+      border-color: rgba(255, 255, 255, .55);
+    }
+
+    .btn-gold {
+      color: #2c2500;
+      background: var(--gold);
+    }
+
+    .btn:hover,
+    .nav-action:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      min-height: 92vh;
+      position: relative;
+      display: grid;
+      align-items: end;
+      padding: 150px 0 56px;
+      color: var(--white);
+      background: #06346f;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(5, 35, 78, .9), rgba(5, 35, 78, .58) 54%, rgba(5, 35, 78, .24));
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background-position: center;
+      background-size: cover;
+      opacity: 0;
+      transform: scale(1.04);
+      animation: heroSlideshow 50s infinite;
+    }
+
+    .hero-slide:nth-child(1) { animation-delay: 0s; }
+    .hero-slide:nth-child(2) { animation-delay: 5s; }
+    .hero-slide:nth-child(3) { animation-delay: 10s; }
+    .hero-slide:nth-child(4) { animation-delay: 15s; }
+    .hero-slide:nth-child(5) { animation-delay: 20s; }
+    .hero-slide:nth-child(6) { animation-delay: 25s; }
+    .hero-slide:nth-child(7) { animation-delay: 30s; }
+    .hero-slide:nth-child(8) { animation-delay: 35s; }
+    .hero-slide:nth-child(9) { animation-delay: 40s; }
+    .hero-slide:nth-child(10) { animation-delay: 45s; }
+
+    @keyframes heroSlideshow {
+      0% { opacity: 0; transform: scale(1.04); }
+      3% { opacity: 1; }
+      10% { opacity: 1; }
+      13% { opacity: 0; transform: scale(1.1); }
+      100% { opacity: 0; transform: scale(1.1); }
+    }
+
+    .hero-content {
+      max-width: 780px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 16px;
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .15);
+      border: 1px solid rgba(255, 255, 255, .25);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      max-width: 840px;
+    }
+
+    .hero p {
+      font-size: clamp(17px, 2.2vw, 24px);
+      max-width: 720px;
+      margin: 20px 0 28px;
+      color: rgba(255, 255, 255, .92);
+      font-weight: 700;
+    }
+
+    .hero-actions,
+    .section-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .quick-panel {
+      margin-top: 42px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid rgba(255, 255, 255, .22);
+      background: rgba(255, 255, 255, .14);
+      backdrop-filter: blur(16px);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .quick-panel div {
+      padding: 18px;
+      min-height: 86px;
+      border-right: 1px solid rgba(255, 255, 255, .16);
+    }
+
+    .quick-panel div:last-child {
+      border-right: 0;
+    }
+
+    .quick-panel strong {
+      display: block;
+      font-size: 25px;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .quick-panel span {
+      display: block;
+      margin-top: 8px;
+      color: rgba(255, 255, 255, .9);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 84px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(30px, 4.2vw, 48px);
+      color: var(--navy);
+    }
+
+    .section-head p {
+      max-width: 620px;
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .about {
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .about-photo {
+      position: relative;
+      min-height: 520px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80") center/cover;
+    }
+
+    .about-badge {
+      position: absolute;
+      left: 24px;
+      bottom: 24px;
+      width: min(290px, calc(100% - 48px));
+      padding: 18px;
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .18);
+    }
+
+    .about-badge strong {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin: 18px 0 0;
+      font-size: 17px;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .feature-list span,
+    .why-item,
+    .faq details {
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: var(--radius);
+    }
+
+    .feature-list span {
+      padding: 13px 14px;
+      font-weight: 800;
+      color: #274660;
+    }
+
+    .packages,
+    .gallery,
+    .booking {
+      background: var(--soft);
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .package-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: -10px 0 24px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: #274660;
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--white);
+    }
+
+    .package-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 32px rgba(24, 70, 113, .08);
+    }
+
+    .package-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .package-body {
+      padding: 20px;
+    }
+
+    .tag {
+      display: inline-flex;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: rgba(41, 182, 246, .14);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .package-card h3 {
+      font-size: 22px;
+      color: var(--ink);
+    }
+
+    .price {
+      margin: 12px 0 18px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .price strong {
+      color: var(--navy);
+      font-size: 23px;
+    }
+
+    .package-detail {
+      margin-top: 24px;
+      padding: 24px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 22px;
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 8px;
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+      color: #344c65;
+      font-weight: 700;
+    }
+
+    .detail-box {
+      padding: 18px;
+      border-radius: var(--radius);
+      background: var(--soft);
+      border: 1px solid var(--line);
+    }
+
+    .detail-box strong {
+      color: var(--navy);
+      font-size: 22px;
+    }
+
+    .why {
+      background: linear-gradient(135deg, #06346f, #0A4FA8);
+      color: var(--white);
+    }
+
+    .why .section-head h2,
+    .why .section-head p {
+      color: var(--white);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .why-item {
+      padding: 22px;
+      background: rgba(255, 255, 255, .1);
+      border-color: rgba(255, 255, 255, .2);
+    }
+
+    .why-item strong {
+      display: block;
+      color: var(--gold);
+      font-size: 29px;
+      margin-bottom: 8px;
+    }
+
+    .dest-grid,
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .destination,
+    .gallery-item {
+      min-height: 230px;
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: #d9e8f4;
+      isolation: isolate;
+    }
+
+    .destination img,
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      transition: transform .45s ease;
+    }
+
+    .destination::after,
+    .gallery-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(0deg, rgba(3, 23, 51, .78), rgba(3, 23, 51, .05));
+    }
+
+    .destination:hover img,
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .destination span,
+    .gallery-item span {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      color: var(--white);
+      font-weight: 900;
+      font-size: 22px;
+      text-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+    }
+
+    .testimonials {
+      background: var(--white);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .testimonial {
+      padding: 24px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 28px rgba(24, 70, 113, .08);
+    }
+
+    .stars {
+      color: #f5a900;
+      letter-spacing: 0;
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .testimonial p {
+      margin: 0 0 16px;
+      color: #344c65;
+      font-size: 17px;
+    }
+
+    .testimonial strong {
+      color: var(--navy);
+    }
+
+    .booking-layout {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .steps {
+      display: grid;
+      gap: 12px;
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      font-weight: 800;
+    }
+
+    .step span {
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--white);
+      flex: 0 0 auto;
+    }
+
+    .booking-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding: 24px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    label {
+      display: grid;
+      gap: 7px;
+      color: #2c435b;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid #cbd9e8;
+      border-radius: var(--radius);
+      min-height: 46px;
+      padding: 11px 12px;
+      font: inherit;
+      color: var(--ink);
+      background: var(--white);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 108px;
+    }
+
+    .span-2 {
+      grid-column: span 2;
+    }
+
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .date-card {
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: 16px;
+    }
+
+    .date-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 20px;
+    }
+
+    .date-card small {
+      display: inline-flex;
+      margin-top: 10px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(41, 182, 246, .14);
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .date-card.limited small {
+      background: #fff0c2;
+      color: #7c5b00;
+    }
+
+    .date-card.full small {
+      background: #ffe0e0;
+      color: #9b1c1c;
+    }
+
+    .calculator {
+      margin-top: 24px;
+      padding: 24px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 32px rgba(24, 70, 113, .08);
+    }
+
+    .calculator h3 {
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .calculator-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    .estimate-result {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius);
+      background: #fff7dc;
+      border: 1px solid #ffe29a;
+      color: #4c3d00;
+      font-weight: 900;
+    }
+
+    .promo {
+      margin-top: 22px;
+      padding: 20px;
+      border-radius: var(--radius);
+      background: #fff7dc;
+      border: 1px solid #ffe29a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: #4c3d00;
+      font-weight: 800;
+    }
+
+    .countdown {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .countdown b {
+      min-width: 58px;
+      text-align: center;
+      padding: 8px;
+      border-radius: var(--radius);
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    .faq-map {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .faq details {
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+
+    .faq summary {
+      cursor: pointer;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .faq p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .map iframe {
+      width: 100%;
+      min-height: 430px;
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    footer {
+      background: #071d36;
+      color: rgba(255, 255, 255, .84);
+      padding: 54px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr .8fr;
+      gap: 28px;
+    }
+
+    .footer-logo {
+      width: 76px;
+      height: 76px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: var(--white);
+      margin-bottom: 14px;
+    }
+
+    footer h3 {
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    footer a,
+    footer span {
+      display: block;
+      margin: 8px 0;
+    }
+
+    .copyright {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, .13);
+      color: rgba(255, 255, 255, .62);
+      font-size: 14px;
+    }
+
+    .floating-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      min-height: 54px;
+      padding: 13px 18px;
+      border-radius: 999px;
+      background: #18b85b;
+      color: var(--white);
+      box-shadow: 0 12px 28px rgba(20, 137, 73, .28);
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .music-toggle {
+      position: fixed;
+      right: 18px;
+      bottom: 86px;
+      z-index: 60;
+      min-height: 46px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, .45);
+      background: rgba(7, 29, 54, .88);
+      color: var(--white);
+      box-shadow: 0 12px 28px rgba(7, 29, 54, .22);
+      font-weight: 900;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+    }
+
+    .music-toggle.playing {
+      background: var(--gold);
+      color: #2c2500;
+    }
+
+    @media (max-width: 1040px) {
+      .menu {
+        display: none;
+      }
+
+      .package-grid,
+      .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .dest-grid,
+      .gallery-grid,
+      .why-grid,
+      .schedule,
+      .calculator-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        width: min(100% - 24px, 1160px);
+      }
+
+      .nav {
+        min-height: 68px;
+      }
+
+      .brand {
+        min-width: auto;
+        font-size: 15px;
+      }
+
+      .brand img {
+        width: 46px;
+        height: 46px;
+      }
+
+      .nav-action {
+        padding: 10px 12px;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 88vh;
+        padding: 116px 0 34px;
+        background-position: 58% center;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .quick-panel {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .quick-panel div {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, .16);
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .section-head,
+      .about-grid,
+      .booking-layout,
+      .faq-map,
+      .footer-grid {
+        grid-template-columns: 1fr;
+        display: grid;
+      }
+
+      .about-photo {
+        min-height: 360px;
+      }
+
+      .feature-list,
+      .package-grid,
+      .testimonial-grid,
+      .dest-grid,
+      .gallery-grid,
+      .why-grid,
+      .schedule,
+      .calculator-grid,
+      .package-detail,
+      .booking-form {
+        grid-template-columns: 1fr;
+      }
+
+      .span-2 {
+        grid-column: auto;
+      }
+
+      .destination,
+      .gallery-item {
+        min-height: 210px;
+      }
+
+      .promo {
+        display: grid;
+      }
+
+      .floating-wa {
+        left: 12px;
+        right: 12px;
+        justify-content: center;
+      }
+
+      .music-toggle {
+        left: 12px;
+        right: 12px;
+        bottom: 82px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Pesona Tour & Travel">
+        <img src="logo_pesona_v1_modern.png" alt="Logo Pesona Tour & Travel">
+        <strong>Pesona <span>Tour & Travel Cirebon</span></strong>
+      </a>
+      <nav class="menu" aria-label="Menu utama">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#paket">Paket Wisata</a>
+        <a href="#destinasi">Open Trip</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="nav-action" href="https://wa.me/6289604441714?text=Halo%20Pesona%20Tour%20%26%20Travel%2C%20saya%20ingin%20booking%20paket%20wisata" target="_blank" rel="noopener">Booking</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?auto=format&fit=crop&w=1800&q=80');" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Cirebon • Open Trip • Private Trip</p>
+        <h1>Wujudkan Liburan Impian Bersama Pesona Tour & Travel Cirebon</h1>
+        <p>Open Trip • Private Trip • Family Gathering • Study Tour • Company Gathering</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://wa.me/6289604441714?text=Halo%20Pesona%20Tour%20%26%20Travel%2C%20saya%20ingin%20booking%20sekarang" target="_blank" rel="noopener">Booking Sekarang</a>
+          <a class="btn btn-secondary" href="#kontak">Hubungi Kami</a>
+          <a class="btn btn-primary" href="#paket">Lihat Paket Wisata</a>
+        </div>
+        <div class="quick-panel" aria-label="Keunggulan singkat">
+          <div><strong>500+</strong><span>Peserta dilayani</span></div>
+          <div><strong>30+</strong><span>Pilihan destinasi</span></div>
+          <div><strong>24/7</strong><span>Admin responsif</span></div>
+          <div><strong>5★</strong><span>Review pelanggan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="tentang">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <div class="about-badge">
+            <strong>Legal & Terpercaya</strong>
+            <p>Tour leader ramah, armada nyaman, dan dokumentasi gratis untuk setiap momen terbaik.</p>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="section-head">
+            <div>
+              <h2>Pesona Tour & Travel Cirebon</h2>
+              <p>Kami adalah biro perjalanan wisata yang berkomitmen menghadirkan perjalanan yang aman, nyaman, dan penuh kenangan.</p>
+            </div>
+          </div>
+          <p>Dengan pengalaman melayani ratusan peserta, kami selalu mengutamakan pelayanan terbaik, armada berkualitas, dan Tour Leader profesional.</p>
+          <div class="feature-list">
+            <span>Tour Leader Berpengalaman</span>
+            <span>Harga Bersahabat</span>
+            <span>Armada Nyaman</span>
+            <span>Dokumentasi Gratis</span>
+            <span>Hotel Berkualitas</span>
+            <span>Legal & Terpercaya</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages" id="paket">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Paket Wisata</h2>
+            <p>Pilih paket favorit, tanyakan jadwal, lalu admin akan bantu susun perjalanan yang paling pas untuk keluarga, sekolah, atau perusahaan.</p>
+          </div>
+          <a class="btn btn-primary" href="#booking">Form Booking</a>
+        </div>
+        <div class="package-tools" aria-label="Filter paket wisata">
+          <button class="filter-btn active" type="button" data-filter="all" onclick="filterPackages('all')">Semua</button>
+          <button class="filter-btn" type="button" data-filter="open-trip" onclick="filterPackages('open-trip')">Open Trip</button>
+          <button class="filter-btn" type="button" data-filter="private-trip" onclick="filterPackages('private-trip')">Private Trip</button>
+          <button class="filter-btn" type="button" data-filter="family" onclick="filterPackages('family')">Family Gathering</button>
+          <button class="filter-btn" type="button" data-filter="custom" onclick="filterPackages('custom')">Custom Trip</button>
+        </div>
+        <div class="package-grid">
+          <article class="package-card" data-category="open-trip" data-package="Open Trip Dieng">
+            <img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=900&q=80" alt="Pemandangan pegunungan Dieng">
+            <div class="package-body">
+              <span class="tag">Open Trip</span>
+              <h3>Dieng</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Open Trip Dieng')">Lihat Detail</button>
+            </div>
+          </article>
+          <article class="package-card" data-category="open-trip" data-package="Open Trip Jogja">
+            <img src="https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=900&q=80" alt="Candi dan suasana wisata Jogja">
+            <div class="package-body">
+              <span class="tag">Open Trip</span>
+              <h3>Jogja</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Open Trip Jogja')">Lihat Detail</button>
+            </div>
+          </article>
+          <article class="package-card" data-category="open-trip" data-package="Bromo Midnight">
+            <img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=80" alt="Gunung Bromo saat pagi">
+            <div class="package-body">
+              <span class="tag">Midnight Trip</span>
+              <h3>Bromo Midnight</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Bromo Midnight')">Lihat Detail</button>
+            </div>
+          </article>
+          <article class="package-card" data-category="private-trip family" data-package="Bandung">
+            <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=80" alt="Suasana kota Bandung">
+            <div class="package-body">
+              <span class="tag">Private Trip</span>
+              <h3>Bandung</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Bandung')">Lihat Detail</button>
+            </div>
+          </article>
+          <article class="package-card" data-category="private-trip family" data-package="Bali">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Pantai Bali">
+            <div class="package-body">
+              <span class="tag">Favorite</span>
+              <h3>Bali</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Bali')">Lihat Detail</button>
+            </div>
+          </article>
+          <article class="package-card" data-category="custom" data-package="Karimunjawa">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=80" alt="Pantai tropis Karimunjawa">
+            <div class="package-body">
+              <span class="tag">Custom Trip</span>
+              <h3>Karimunjawa</h3>
+              <p class="price">Mulai <strong>Rp xxx.xxx</strong></p>
+              <button class="btn btn-primary" type="button" onclick="selectPackage('Karimunjawa')">Lihat Detail</button>
+            </div>
+          </article>
+        </div>
+        <div class="package-detail" id="packageDetail">
+          <div>
+            <span class="tag" id="detailTag">Paket Favorit</span>
+            <h3 id="detailTitle">Pilih paket untuk melihat detail</h3>
+            <p id="detailDesc">Klik tombol Lihat Detail pada paket wisata. Detail itinerary, fasilitas, dan rekomendasi peserta akan tampil di sini.</p>
+            <ul class="detail-list" id="detailList">
+              <li>Itinerary ringkas dan fleksibel</li>
+              <li>Admin bantu cek tanggal dan kuota</li>
+              <li>Bisa disesuaikan untuk keluarga, sekolah, atau perusahaan</li>
+            </ul>
+          </div>
+          <div class="detail-box">
+            <strong id="detailPrice">Mulai Rp xxx.xxx</strong>
+            <p id="detailNote">Harga final menyesuaikan tanggal, jumlah peserta, hotel, armada, dan titik jemput.</p>
+            <div class="section-actions">
+              <a class="btn btn-gold" id="detailWa" href="https://wa.me/6289604441714?text=Halo%20Pesona%20Tour%20%26%20Travel%2C%20saya%20ingin%20tanya%20paket%20wisata" target="_blank" rel="noopener">Tanya Paket Ini</a>
+              <a class="btn btn-primary" href="#booking">Booking</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Kenapa Harus Pesona?</h2>
+            <p>Liburan bukan soal pergi jauh. Tetapi tentang menciptakan kenangan bersama.</p>
+          </div>
+        </div>
+        <div class="why-grid">
+          <div class="why-item"><strong>500+</strong>Sudah dipercaya ratusan peserta.</div>
+          <div class="why-item"><strong>Bus</strong>Armada terbaik dan nyaman.</div>
+          <div class="why-item"><strong>Hotel</strong>Akomodasi berkualitas sesuai paket.</div>
+          <div class="why-item"><strong>Foto</strong>Dokumentasi gratis untuk peserta.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinasi">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Destinasi Favorit</h2>
+            <p>Dari pegunungan, pantai, kota budaya, sampai gathering kantor, semuanya bisa disesuaikan dengan kebutuhan rombongan.</p>
+          </div>
+        </div>
+        <div class="dest-grid">
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=700&q=80" alt="Dieng"><span>Dieng</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=700&q=80" alt="Jogja"><span>Jogja</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=700&q=80" alt="Bromo"><span>Bromo</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80" alt="Bali"><span>Bali</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=700&q=80" alt="Bandung"><span>Bandung</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Pangandaran"><span>Pangandaran</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=700&q=80" alt="Karimunjawa"><span>Karimunjawa</span></a>
+          <a class="destination" href="#booking"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Ciwidey"><span>Ciwidey</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimoni">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Testimoni</h2>
+            <p>Beberapa cerita singkat dari pelanggan yang sudah berangkat bersama Pesona Tour & Travel.</p>
+          </div>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"Pelayanannya luar biasa. Tour Leader ramah dan itinerary sangat rapi."</p>
+            <strong>Ibu Rina</strong>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"Sudah tiga kali ikut Pesona Tour. Setiap perjalanan selalu nyaman dan menyenangkan."</p>
+            <strong>Pak Dedi</strong>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"Pasti ikut lagi. Admin responsif, bus bersih, dan jadwalnya enak."</p>
+            <strong>Ibu Susi</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Galeri Perjalanan</h2>
+            <p>Momen family gathering, open trip, bus, hotel, makan bersama, sunrise, dan video reel perjalanan.</p>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Family gathering"><span>Family Gathering</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="Open trip"><span>Open Trip</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=80" alt="Bus wisata"><span>Bus</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Hotel nyaman"><span>Hotel</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Makan bersama"><span>Makan</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="Sunrise"><span>Sunrise</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Pantai"><span>Wisata Pantai</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Video reel"><span>Video Reel</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80" alt="Pegunungan hijau"><span>Mountain View</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt="Danau dan alam terbuka"><span>Wisata Alam</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="Perjalanan rombongan"><span>Trip Rombongan</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Destinasi tropis"><span>Island Trip</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?auto=format&fit=crop&w=700&q=80" alt="Camping dan perjalanan malam"><span>Adventure</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="Peserta gathering"><span>Company Gathering</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Kamar hotel"><span>Kamar Hotel</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&w=700&q=80" alt="Perjalanan bus"><span>Perjalanan Bus</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=700&q=80" alt="Kuliner perjalanan"><span>Kuliner Trip</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516546453174-5e1098a4b4af?auto=format&fit=crop&w=700&q=80" alt="Kebersamaan peserta wisata"><span>Momen Bersama</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Proses Booking</h2>
+            <p>Mudah dan cepat. Isi form singkat atau langsung hubungi admin untuk cek jadwal keberangkatan.</p>
+          </div>
+        </div>
+        <div class="booking-layout">
+          <div>
+            <div class="steps">
+              <div class="step"><span>1</span>Pilih Paket</div>
+              <div class="step"><span>2</span>Hubungi Admin</div>
+              <div class="step"><span>3</span>DP</div>
+              <div class="step"><span>4</span>Masuk Grup WhatsApp</div>
+              <div class="step"><span>5</span>Berangkat</div>
+            </div>
+            <div class="schedule" aria-label="Kalender jadwal keberangkatan">
+              <div class="date-card"><strong>20 Jul</strong>Dieng<small>Tersedia</small></div>
+              <div class="date-card limited"><strong>27 Jul</strong>Jogja<small>Hampir Penuh</small></div>
+              <div class="date-card"><strong>03 Agu</strong>Bromo<small>Tersedia</small></div>
+              <div class="date-card full"><strong>10 Agu</strong>Bali<small>Full</small></div>
+            </div>
+            <div class="promo">
+              <span>Promo early bird berakhir dalam</span>
+              <div class="countdown" id="countdown" aria-live="polite">
+                <b>00h</b><b>00j</b><b>00m</b><b>00d</b>
+              </div>
+            </div>
+            <div class="calculator">
+              <h3>Kalkulator Private Trip</h3>
+              <div class="calculator-grid">
+                <label>Destinasi
+                  <select id="calcDestination">
+                    <option value="350000">Bandung</option>
+                    <option value="450000">Jogja</option>
+                    <option value="550000">Bromo</option>
+                    <option value="850000">Bali</option>
+                  </select>
+                </label>
+                <label>Peserta
+                  <input id="calcPeople" type="number" min="2" value="10">
+                </label>
+                <label>Durasi
+                  <select id="calcDays">
+                    <option value="1">1 hari</option>
+                    <option value="2">2 hari</option>
+                    <option value="3">3 hari</option>
+                  </select>
+                </label>
+                <button class="btn btn-primary" type="button" onclick="calculateEstimate()">Hitung</button>
+              </div>
+              <div class="estimate-result" id="estimateResult">Estimasi akan tampil di sini.</div>
+            </div>
+          </div>
+          <form class="booking-form" onsubmit="sendBooking(event)">
+            <label>Nama
+              <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required>
+            </label>
+            <label>WhatsApp
+              <input id="wa" name="wa" type="tel" placeholder="08xxxxxxxxxx" required>
+            </label>
+            <label>Paket
+              <select id="paketForm" name="paket" required>
+                <option value="">Pilih paket</option>
+                <option>Open Trip Dieng</option>
+                <option>Open Trip Jogja</option>
+                <option>Bromo Midnight</option>
+                <option>Bandung</option>
+                <option>Bali</option>
+                <option>Karimunjawa</option>
+                <option>Custom Trip</option>
+              </select>
+            </label>
+            <label>Jenis Trip
+              <select id="jenisTrip" name="jenisTrip">
+                <option>Open Trip</option>
+                <option>Private Trip</option>
+                <option>Family Gathering</option>
+                <option>Study Tour</option>
+                <option>Company Gathering</option>
+              </select>
+            </label>
+            <label>Jumlah Peserta
+              <input id="peserta" name="peserta" type="number" min="1" placeholder="Contoh: 4" required>
+            </label>
+            <label>Tanggal Rencana
+              <input id="tanggal" name="tanggal" type="date">
+            </label>
+            <label class="span-2">Titik Jemput
+              <input id="jemput" name="jemput" type="text" placeholder="Contoh: Cirebon Kota / rumah / sekolah / kantor">
+            </label>
+            <label class="span-2">Catatan
+              <textarea id="catatan" name="catatan" placeholder="Tanggal rencana, titik jemput, atau kebutuhan khusus"></textarea>
+            </label>
+            <button class="btn btn-primary span-2" type="submit">Kirim Booking via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <div class="container faq-map">
+        <div class="faq">
+          <div class="section-head">
+            <div>
+              <h2>FAQ</h2>
+              <p>Jawaban cepat sebelum Anda booking.</p>
+            </div>
+          </div>
+          <details open>
+            <summary>Apakah bisa cicilan?</summary>
+            <p>Bisa. Hubungi admin untuk skema pembayaran sesuai paket.</p>
+          </details>
+          <details>
+            <summary>Apakah anak-anak boleh ikut?</summary>
+            <p>Boleh. Kami bantu rekomendasikan paket yang nyaman untuk keluarga.</p>
+          </details>
+          <details>
+            <summary>Apakah hotel satu kamar?</summary>
+            <p>Sesuai paket dan jumlah peserta. Detail kamar akan dijelaskan sebelum DP.</p>
+          </details>
+          <details>
+            <summary>Apakah ada dokumentasi?</summary>
+            <p>Gratis untuk paket tertentu dan bisa dikonfirmasi saat booking.</p>
+          </details>
+        </div>
+        <div class="map">
+          <div class="section-head">
+            <div>
+              <h2>Kontak</h2>
+              <p>Lokasi kantor sesuai pin Google Maps. Konsultasi trip bisa lewat WhatsApp, Instagram, Facebook, TikTok, atau datang sesuai janji temu.</p>
+            </div>
+          </div>
+          <iframe title="Google Maps Pesona Tour & Travel" loading="lazy" allowfullscreen src="https://maps.google.com/maps?output=embed&q=Pesona%20Tour%20%26%20Travel%20Cirebon"></iframe>
+          <div class="section-actions" style="margin-top: 14px;">
+            <a class="btn btn-primary" href="https://maps.app.goo.gl/3tnPdN7Pp3PDZZLZA" target="_blank" rel="noopener">Buka Lokasi di Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="logo_pesona_v1_modern.png" alt="Logo Pesona Tour & Travel">
+          <h3>Pesona Tour & Travel Cirebon</h3>
+          <p>Biro perjalanan wisata untuk open trip, private trip, family gathering, study tour, dan company gathering.</p>
+        </div>
+        <div>
+          <h3>Kontak</h3>
+          <span>Alamat: Kabupaten Cirebon</span>
+          <a href="https://pesonatravelcirebon.com" target="_blank" rel="noopener">pesonatravelcirebon.com</a>
+          <a href="https://wa.me/6289604441714" target="_blank" rel="noopener">WhatsApp: 089604441714</a>
+          <a href="https://maps.app.goo.gl/3tnPdN7Pp3PDZZLZA" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+        <div>
+          <h3>Social Media</h3>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+          <a href="#paket">Blog Paket Wisata</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Pesona Tour & Travel Cirebon. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button class="music-toggle" id="musicToggle" type="button" onclick="toggleMusic()">Putar Musik</button>
+  <a class="floating-wa" href="https://wa.me/6289604441714?text=Halo%20Pesona%20Tour%20%26%20Travel%2C%20saya%20ingin%20konsultasi%20paket%20wisata" target="_blank" rel="noopener">WhatsApp Admin</a>
+
+  <script>
+    let audioContext;
+    let musicNodes = [];
+    let musicTimer;
+    let musicPlaying = false;
+
+    function createTone(frequency, start, duration, volume, type = "sine") {
+      const oscillator = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+      oscillator.type = type;
+      oscillator.frequency.setValueAtTime(frequency, start);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(volume, start + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      oscillator.connect(gain);
+      gain.connect(audioContext.destination);
+      oscillator.start(start);
+      oscillator.stop(start + duration + 0.05);
+      musicNodes.push(oscillator, gain);
+    }
+
+    function playTravelLoop() {
+      if (!musicPlaying || !audioContext) return;
+      const now = audioContext.currentTime + 0.05;
+      const melody = [392, 440, 493.88, 587.33, 659.25, 587.33, 493.88, 440, 392, 440, 493.88, 523.25, 587.33, 659.25, 783.99, 659.25];
+      const harmony = [261.63, 329.63, 392, 329.63, 293.66, 369.99, 440, 369.99];
+      const bass = [130.81, 196, 146.83, 220];
+      melody.forEach((note, index) => createTone(note, now + index * 0.24, 0.19, 0.032, "triangle"));
+      harmony.forEach((note, index) => createTone(note, now + index * 0.48, 0.38, 0.018, "sine"));
+      bass.forEach((note, index) => createTone(note, now + index * 0.96, 0.66, 0.017, "sine"));
+      musicTimer = setTimeout(playTravelLoop, 3900);
+    }
+
+    function stopMusic() {
+      musicPlaying = false;
+      clearTimeout(musicTimer);
+      musicNodes.forEach((node) => {
+        try {
+          if (node.stop) node.stop();
+          if (node.disconnect) node.disconnect();
+        } catch (error) {}
+      });
+      musicNodes = [];
+      const button = document.getElementById("musicToggle");
+      button.textContent = "Putar Musik";
+      button.classList.remove("playing");
+    }
+
+    function toggleMusic() {
+      const button = document.getElementById("musicToggle");
+      if (musicPlaying) {
+        stopMusic();
+        return;
+      }
+      audioContext = audioContext || new (window.AudioContext || window.webkitAudioContext)();
+      audioContext.resume();
+      musicPlaying = true;
+      button.textContent = "Matikan Musik";
+      button.classList.add("playing");
+      playTravelLoop();
+    }
+
+    const packageDetails = {
+      "Open Trip Dieng": {
+        tag: "Open Trip",
+        title: "Open Trip Dieng",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Cocok untuk peserta yang ingin menikmati sunrise, dataran tinggi, spot foto alam, dan perjalanan singkat yang padat pengalaman.",
+        items: ["Transportasi wisata", "Tour leader", "Tiket destinasi sesuai paket", "Dokumentasi perjalanan"],
+        type: "Open Trip"
+      },
+      "Open Trip Jogja": {
+        tag: "Open Trip",
+        title: "Open Trip Jogja",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Paket santai untuk wisata budaya, belanja, kuliner, dan destinasi populer Jogja bersama rombongan open trip.",
+        items: ["Transportasi wisata", "Tour leader", "Itinerary rapi", "Bisa tambah destinasi pilihan"],
+        type: "Open Trip"
+      },
+      "Bromo Midnight": {
+        tag: "Midnight Trip",
+        title: "Bromo Midnight",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Berangkat malam untuk mengejar sunrise Bromo, cocok untuk peserta yang ingin trip singkat tanpa menginap.",
+        items: ["Transportasi PP", "Jeep Bromo", "Tour leader", "Spot sunrise dan lautan pasir"],
+        type: "Open Trip"
+      },
+      "Bandung": {
+        tag: "Private Trip",
+        title: "Private Trip Bandung",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Rekomendasi untuk family gathering, kantor, sekolah, atau keluarga besar dengan jadwal yang bisa disesuaikan.",
+        items: ["Armada sesuai jumlah peserta", "Hotel opsional", "Destinasi fleksibel", "Dokumentasi perjalanan"],
+        type: "Private Trip"
+      },
+      "Bali": {
+        tag: "Favorite",
+        title: "Trip Bali",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Paket favorit untuk rombongan yang ingin liburan lengkap: pantai, budaya, kuliner, dan hotel nyaman.",
+        items: ["Transportasi wisata", "Hotel sesuai paket", "Tour leader", "Itinerary bisa custom"],
+        type: "Private Trip"
+      },
+      "Karimunjawa": {
+        tag: "Custom Trip",
+        title: "Karimunjawa Custom Trip",
+        price: "Mulai Rp xxx.xxx",
+        desc: "Trip pulau dan pantai untuk rombongan kecil maupun besar, dengan opsi itinerary menyesuaikan jadwal kapal.",
+        items: ["Konsultasi jadwal kapal", "Penginapan opsional", "Island hopping", "Dokumentasi perjalanan"],
+        type: "Private Trip"
+      }
+    };
+
+    function filterPackages(filter) {
+      document.querySelectorAll(".filter-btn").forEach((button) => {
+        button.classList.toggle("active", button.dataset.filter === filter);
+      });
+      document.querySelectorAll(".package-card").forEach((card) => {
+        const categories = card.dataset.category.split(" ");
+        card.style.display = filter === "all" || categories.includes(filter) ? "" : "none";
+      });
+    }
+
+    function selectPackage(packageName) {
+      const detail = packageDetails[packageName];
+      if (!detail) return;
+      document.getElementById("detailTag").textContent = detail.tag;
+      document.getElementById("detailTitle").textContent = detail.title;
+      document.getElementById("detailDesc").textContent = detail.desc;
+      document.getElementById("detailPrice").textContent = detail.price;
+      document.getElementById("detailList").innerHTML = detail.items.map((item) => `<li>${item}</li>`).join("");
+      document.getElementById("detailWa").href = `https://wa.me/6289604441714?text=${encodeURIComponent(`Halo Pesona Tour & Travel, saya ingin tanya detail paket ${detail.title}.`)}`;
+      document.getElementById("paketForm").value = packageName;
+      document.getElementById("jenisTrip").value = detail.type;
+      document.getElementById("packageDetail").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function calculateEstimate() {
+      const destination = document.getElementById("calcDestination");
+      const people = Math.max(2, Number(document.getElementById("calcPeople").value || 2));
+      const days = Number(document.getElementById("calcDays").value || 1);
+      const base = Number(destination.value);
+      const total = base * people * days;
+      const formatted = new Intl.NumberFormat("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 }).format(total);
+      document.getElementById("estimateResult").textContent = `Estimasi ${destination.options[destination.selectedIndex].text} untuk ${people} peserta selama ${days} hari: ${formatted}. Harga final akan dikonfirmasi admin.`;
+    }
+
+    const promoEnd = new Date();
+    promoEnd.setDate(promoEnd.getDate() + 5);
+    promoEnd.setHours(23, 59, 59, 999);
+
+    function tickCountdown() {
+      const distance = Math.max(0, promoEnd - new Date());
+      const days = Math.floor(distance / 86400000);
+      const hours = Math.floor((distance % 86400000) / 3600000);
+      const minutes = Math.floor((distance % 3600000) / 60000);
+      const seconds = Math.floor((distance % 60000) / 1000);
+      document.getElementById("countdown").innerHTML = `
+        <b>${String(days).padStart(2, "0")}h</b>
+        <b>${String(hours).padStart(2, "0")}j</b>
+        <b>${String(minutes).padStart(2, "0")}m</b>
+        <b>${String(seconds).padStart(2, "0")}d</b>
+      `;
+    }
+
+    function sendBooking(event) {
+      event.preventDefault();
+      const nama = document.getElementById("nama").value.trim();
+      const wa = document.getElementById("wa").value.trim();
+      const paket = document.getElementById("paketForm").value;
+      const jenisTrip = document.getElementById("jenisTrip").value;
+      const peserta = document.getElementById("peserta").value;
+      const tanggal = document.getElementById("tanggal").value;
+      const jemput = document.getElementById("jemput").value.trim();
+      const catatan = document.getElementById("catatan").value.trim();
+      const message = `Halo Pesona Tour & Travel, saya ingin booking.\n\nNama: ${nama}\nWhatsApp: ${wa}\nPaket: ${paket}\nJenis Trip: ${jenisTrip}\nJumlah Peserta: ${peserta}\nTanggal Rencana: ${tanggal || "-"}\nTitik Jemput: ${jemput || "-"}\nCatatan: ${catatan || "-"}`;
+      window.open(`https://wa.me/6289604441714?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+    }
+
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+    calculateEstimate();
+  </script>
+</body>
+</html>
